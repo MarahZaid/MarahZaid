@@ -1,0 +1,60 @@
+name: Update profile stats
+
+# Security: this repository and its logs are public. Never add pull_request or
+# pull_request_target triggers here, because this workflow holds tokens for private repositories.
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/scripts/stats.mjs", ".github/workflows/stats.yml"]
+
+permissions: {}
+
+concurrency: profile-stats
+
+jobs:
+  stats:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write # commit the generated cards to this repository only
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Generate cards
+        env:
+          # Read-only fine-grained tokens, one per owner, and the private repositories to include.
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          STATS_ORG_TOKEN: ${{ secrets.STATS_ORG_TOKEN }}
+          STATS_PRIVATE_REPOS: ${{ secrets.STATS_PRIVATE_REPOS }}
+          STATS_USER: MarahZaid
+          # Every email used in your git commits, separated by spaces.
+          STATS_EMAILS: mmzaid000@gmail.com marahzaid@localhost.localdomain
+        run: |
+          if [ -z "$STATS_TOKEN" ] || [ -z "$STATS_ORG_TOKEN" ] || [ -z "$STATS_PRIVATE_REPOS" ]; then
+            echo "::error::Add the STATS_TOKEN, STATS_ORG_TOKEN and STATS_PRIVATE_REPOS repository secrets."
+            exit 1
+          fi
+          for repo in ${STATS_PRIVATE_REPOS//,/ }; do
+            echo "::add-mask::$repo"
+            echo "::add-mask::${repo#*/}"
+          done
+          node .github/scripts/stats.mjs
+
+      - name: Commit updated cards
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          git add profile/stats.svg profile/top-langs.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile stats"
+          git pull --quiet --rebase origin main
+          git push --quiet "https://x-access-token:$PUSH_TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:main
