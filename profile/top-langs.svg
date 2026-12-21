@@ -1,6 +1,6 @@
 <svg width="380" height="165" viewBox="0 0 380 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
 <title id="titleId">Top Languages</title>
-<desc id="descId">TypeScript 50.65%, JavaScript 38.98%, CSS 3.75%, Python 3.44%, HTML 2.34%, Dart 0.84%</desc>
+<desc id="descId">TypeScript 57.89%, JavaScript 33.44%, CSS 3.12%, Python 2.91%, HTML 1.95%, Dart 0.70%</desc>
 <style>
 .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; animation: fadeInAnimation 0.8s ease-in-out forwards; }
 @supports(-moz-appearance: auto) { .header { font-size: 15.5px; } }
@@ -15,29 +15,29 @@
 <g transform="translate(0, 55)">
 <g transform="translate(25, 0)">
 <mask id="rect-mask"><rect x="0" y="0" width="330" height="8" fill="white" rx="5"/></mask>
-<rect mask="url(#rect-mask)" x="0.00" y="0" width="167.15" height="8" fill="#3178c6"/>
-<rect mask="url(#rect-mask)" x="167.15" y="0" width="128.64" height="8" fill="#f1e05a"/>
-<rect mask="url(#rect-mask)" x="295.79" y="0" width="12.38" height="8" fill="#663399"/>
-<rect mask="url(#rect-mask)" x="308.17" y="0" width="11.34" height="8" fill="#3572A5"/>
-<rect mask="url(#rect-mask)" x="319.51" y="0" width="17.72" height="8" fill="#e34c26"/>
-<rect mask="url(#rect-mask)" x="327.23" y="0" width="12.77" height="8" fill="#00B4AB"/>
+<rect mask="url(#rect-mask)" x="0.00" y="0" width="191.04" height="8" fill="#3178c6"/>
+<rect mask="url(#rect-mask)" x="191.04" y="0" width="110.35" height="8" fill="#f1e05a"/>
+<rect mask="url(#rect-mask)" x="301.38" y="0" width="10.30" height="8" fill="#663399"/>
+<rect mask="url(#rect-mask)" x="311.68" y="0" width="19.59" height="8" fill="#3572A5"/>
+<rect mask="url(#rect-mask)" x="321.27" y="0" width="16.42" height="8" fill="#e34c26"/>
+<rect mask="url(#rect-mask)" x="327.69" y="0" width="12.31" height="8" fill="#00B4AB"/>
 <g transform="translate(0, 25)"><g class="stagger" style="animation-delay: 450ms">
-<circle cx="5" cy="6" r="5" fill="#3178c6"/><text x="15" y="10" class="lang-name">TypeScript 50.65%</text>
+<circle cx="5" cy="6" r="5" fill="#3178c6"/><text x="15" y="10" class="lang-name">TypeScript 57.89%</text>
 </g></g>
 <g transform="translate(0, 50)"><g class="stagger" style="animation-delay: 600ms">
-<circle cx="5" cy="6" r="5" fill="#f1e05a"/><text x="15" y="10" class="lang-name">JavaScript 38.98%</text>
+<circle cx="5" cy="6" r="5" fill="#f1e05a"/><text x="15" y="10" class="lang-name">JavaScript 33.44%</text>
 </g></g>
 <g transform="translate(0, 75)"><g class="stagger" style="animation-delay: 750ms">
-<circle cx="5" cy="6" r="5" fill="#663399"/><text x="15" y="10" class="lang-name">CSS 3.75%</text>
+<circle cx="5" cy="6" r="5" fill="#663399"/><text x="15" y="10" class="lang-name">CSS 3.12%</text>
 </g></g>
 <g transform="translate(185, 25)"><g class="stagger" style="animation-delay: 450ms">
-<circle cx="5" cy="6" r="5" fill="#3572A5"/><text x="15" y="10" class="lang-name">Python 3.44%</text>
+<circle cx="5" cy="6" r="5" fill="#3572A5"/><text x="15" y="10" class="lang-name">Python 2.91%</text>
 </g></g>
 <g transform="translate(185, 50)"><g class="stagger" style="animation-delay: 600ms">
-<circle cx="5" cy="6" r="5" fill="#e34c26"/><text x="15" y="10" class="lang-name">HTML 2.34%</text>
+<circle cx="5" cy="6" r="5" fill="#e34c26"/><text x="15" y="10" class="lang-name">HTML 1.95%</text>
 </g></g>
 <g transform="translate(185, 75)"><g class="stagger" style="animation-delay: 750ms">
-<circle cx="5" cy="6" r="5" fill="#00B4AB"/><text x="15" y="10" class="lang-name">Dart 0.84%</text>
+<circle cx="5" cy="6" r="5" fill="#00B4AB"/><text x="15" y="10" class="lang-name">Dart 0.70%</text>
 </g></g>
 </g>
 </g>
